@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scikit-learn>=1.3
+jupyter>=1.0
+
+# Опционально, если запускать прогнозирование через ARIMA/SARIMA
+# вместо Gradient Boosting (требует доступа к интернету для установки):
+# statsmodels>=0.14
